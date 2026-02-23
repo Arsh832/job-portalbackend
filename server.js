@@ -13,7 +13,7 @@ mongoose.connect(process.env.MONGO_URI)
   .catch(err => console.log(err));
 
 app.use("/api/auth", require("./routes/auth"));
-app.use("/api/jobs", require("./routes/jobs"));
+app.use("/api/jobs", require("./routes/Job"));
 app.use("/api/stats", require("./routes/stats"));
 app.use("/uploads", express.static("uploads"));
 
