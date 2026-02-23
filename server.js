@@ -18,6 +18,6 @@ app.use("/api/stats", require("./routes/stats"));
 app.use("/uploads", express.static("uploads"));
 
 
-app.listen(5000, "0.0.0.0", () => {
-  console.log("Server running on 5000");
+app.listen(process.env.PORT, () => {
+  console.log("Server running on", process.env.PORT);
 });
